@@ -48,7 +48,7 @@
 
 <table>
 <tr>
-<td width="25%" align="center">
+<td width="25%" align="">
 
 ### **Frontend Development**
 - ⚛️ React & Next.js
@@ -61,7 +61,7 @@
 - 🌐 Web Accessibility
 
 </td>
-<td width="25%" align="center">
+<td width="25%" align="">
 
 ### **Backend Development**
 - 🐍 Python/Django
@@ -74,7 +74,7 @@
 - 🚀 Serverless
 
 </td>
-<td width="25%" align="center">
+<td width="25%" align="">
 
 ### **Mobile Development**
 - 📱 React Native
@@ -87,7 +87,7 @@
 - 💳 Payment Integration
 
 </td>
-<td width="25%" align="center">
+<td width="25%" align="">
 
 ### **DevOps & Cloud**
 - 🐳 Docker & Kubernetes
