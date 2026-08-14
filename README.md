@@ -110,7 +110,7 @@
 ## 💼 **Professional Experience**
 
 
-### **Senior Software Developer** | [OneTap Technologies](https://www.onetap.et)
+### **Software Developer** | [OneTap Technologies](https://www.onetap.et)
 `February 2026 – Present` | *Addis Ababa, Ethiopia*
 
 > **Fintech Application Development & Technical Leadership**
