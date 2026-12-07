@@ -33,17 +33,15 @@
 <!-- ============================== ABOUT ============================== -->
 ## 👋 About Me
 
-```js
-const birku = {
-  role: "Full Stack Software Engineer",
-  focus: ["Fintech", "SaaS", "ERP", "AI-enabled apps"],
-  backend: ["Python/Django", "Java/Spring Boot", "Node.js"],
-  frontend: ["React", "Next.js", "TypeScript"],
-  mobile: ["React Native", "Expo"],
-  location: "Addis Ababa, Ethiopia",
-  available: true,
-};
-```
+| | |
+|---|---|
+| 🧑‍💻 **Role** | Full Stack Software Engineer |
+| 🎯 **Focus** | Fintech · SaaS · ERP · AI-enabled apps |
+| ⚙️ **Backend** | Python/Django · Java/Spring Boot · Node.js |
+| 🎨 **Frontend** | React · Next.js · TypeScript |
+| 📱 **Mobile** | React Native · Expo |
+| 📍 **Location** | Addis Ababa, Ethiopia 🇪🇹 |
+| 🟢 **Status** | Open to opportunities |
 
 I'm a **Full Stack Software Engineer with 3+ years of experience** building web, mobile, fintech, SaaS and enterprise applications. I design RESTful APIs, integrate third-party services, build secure authentication and payment workflows, and ship scalable systems using microservices and modular architectures.
 
