@@ -1,497 +1,303 @@
+<!-- ============================== HEADER ============================== -->
 <div align="center">
 
-# **Birku Woldie** ⚡
-### **Full Stack Developer** | React | Next.js | Django | React Native | RAG | AI Agents
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Birku%20Woldie&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Software%20Engineer%20%E2%80%A2%20Fintech%20%E2%80%A2%20AI-Enabled%20Apps&descSize=20&descAlignY=60" alt="Birku Woldie header" width="100%"/>
 
----
+<a href="https://github.com/birkuwoldie">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Building+scalable+web+%26+mobile+products;Python+%7C+Django+%7C+Java+%7C+Spring+Boot;React+%7C+Next.js+%7C+React+Native;Fintech+%7C+SaaS+%7C+ERP+%7C+RAG+%26+AI+Agents;Clean+architecture.+Secure+by+design." alt="Typing animation"/>
+</a>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://birku.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/birkutelele/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:birkuwoldie98@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/birkuwoldie)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/251960663713)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/birkuwoldie)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@birkuwoldie)
-[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/birkuwoldie)
+<br/>
+
+<img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA043?style=for-the-badge&logo=statuspage&logoColor=white"/>
+<img src="https://img.shields.io/badge/Experience-3%2B%20Years-58A6FF?style=for-the-badge&logo=code&logoColor=white"/>
+<img src="https://img.shields.io/badge/Based%20in-Addis%20Ababa%2C%20Ethiopia-EA4335?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/Projects-15%2B-FFD93D?style=for-the-badge&logo=rocket&logoColor=black"/>
+<img src="https://img.shields.io/badge/Clients-10%2B-6C5CE7?style=for-the-badge&logo=handshake&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://birku.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/birkutelele/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:birkuwoldie98@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://wa.me/251960663713"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+<a href="https://x.com/birkuwoldie"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
+<a href="https://youtube.com/@birkuwoldie"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+<a href="https://dev.to/birkuwoldie"><img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white"/></a>
+<a href="https://cal.com/birku"><img src="https://img.shields.io/badge/Book%20a%20Call-4285F4?style=for-the-badge&logo=googlecalendar&logoColor=white"/></a>
 
 </div>
 
----
+<br/>
 
-## 👋 **About Me**
+<!-- ============================== ABOUT ============================== -->
+## 👋 About Me
 
-<div align="center">
-  
-  <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Scalable+Web+%26+Mobile+Solutions;Full+Stack+Developer+%7C+React+Specialist;Passionate+About+Clean+Architecture;Open+Source+Contributor;RAG+%26+AI+Agent+Enthusiast" alt="Typing SVG" />
-  </p>
+```text
+┌──────────────────────────────────────────────────────────────────┐
+│  const birku = {                                                 │
+│    role:      "Full Stack Software Engineer",                    │
+│    focus:     ["Fintech", "SaaS", "ERP", "AI-enabled apps"],     │
+│    backend:   ["Python/Django", "Java/Spring Boot", "Node.js"],  │
+│    frontend:  ["React", "Next.js", "TypeScript"],                │
+│    mobile:    ["React Native", "Expo"],                          │
+│    location:  "Addis Ababa, Ethiopia 🇪🇹",                        │
+│    available: true                                               │
+│  };                                                              │
+└──────────────────────────────────────────────────────────────────┘
+```
 
-  <p align="center">
-    <img src="https://img.shields.io/badge/Status-Actively%20Seeking%20New%20Opportunities-2EA043?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Experience-3%2B%20Years-58A6FF?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Location-Addis%20Ababa%2C%20Ethiopia-EA4335?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Projects-15%2B-FFD93D?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Clients-10%2B-6C5CE7?style=for-the-badge" />
-  </p>
+I'm a **Full Stack Software Engineer with 3+ years of experience** building web, mobile, fintech, SaaS and enterprise applications. I design RESTful APIs, integrate third-party services, build secure authentication and payment workflows, and ship scalable systems using microservices and modular architectures.
 
-<p>
-  <i>Passionate full-stack developer with 3+ years of experience building enterprise-grade applications. Specializing in React ecosystem, cloud architecture, and team leadership. Currently seeking new challenges and opportunities to build impactful software.</i>
-</p>
+I also build **AI-enabled applications**, integrating generative AI and RAG pipelines into real products. I'm a collaborative engineer: code reviews, mentoring, Agile delivery, testing and cloud deployment are part of how I work every day.
 
-</div>
+<br/>
 
----
-
-## 🎯 **Core Competencies**
-
-<div align="center">
+<!-- ============================== TECH STACK ============================== -->
+## 🛠️ Tech Stack
 
 <table>
 <tr>
-<td width="25%" align="">
+<td width="50%" valign="top">
 
-### **Frontend Development**
-- ⚛️ React & Next.js
-- 📘 TypeScript
-- 🎯 State Management
-- ⚡ Performance Opt.
-- 🧪 Testing (Jest/Cypress)
-- 🎨 UI/UX Design
-- 📱 Responsive Design
-- 🌐 Web Accessibility
+**🎨 Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,sass,html,css,figma&perline=10" /><br/><br/>
 
-</td>
-<td width="25%" align="">
+**⚙️ Backend**<br/>
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,java,spring,nodejs,express,graphql&perline=10" /><br/><br/>
 
-### **Backend Development**
-- 🐍 Python/Django
-- 🟢 Node.js/Express
-- 🔗 REST/GraphQL APIs
-- 🗄️ Database Design
-- 🔄 Microservices
-- 🔐 Authentication
-- 📊 API Design
-- 🚀 Serverless
+**📱 Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=react,firebase&perline=10" /> &nbsp;React Native · Expo
 
 </td>
-<td width="25%" align="">
+<td width="50%" valign="top">
 
-### **Mobile Development**
-- 📱 React Native
-- 🚀 Expo
-- 📲 Mobile CI/CD
-- 🏪 App Store Deployment
-- 🔄 Push Notifications
-- 📍 Geolocation
-- 📷 Camera Integration
-- 💳 Payment Integration
+**🗄️ Databases**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch,supabase,sqlite&perline=10" /><br/><br/>
 
-</td>
-<td width="25%" align="">
+**☁️ DevOps & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,nginx,linux,vercel,netlify&perline=10" /><br/><br/>
 
-### **DevOps & Cloud**
-- 🐳 Docker & Kubernetes
-- 🔄 CI/CD Pipelines
-- 📊 Monitoring & Logging
-- ☁️ Infrastructure as Code
-- 🛡️ Security Best Practices
-- 🌩️ AWS, GCP, Azure
-- 🔧 Configuration Mgmt
-- 📈 Performance Monitoring
+**🤖 AI & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,jira,notion,vscode,slack&perline=10" /><br/>
+OpenAI · LangChain · Pinecone · HuggingFace
 
 </td>
 </tr>
 </table>
 
-</div>
+<br/>
 
----
-
-## 💼 **Professional Experience**
-
-
-### **Software Developer** | [OneTap Technologies](https://www.onetap.et)
-`February 2026 – Present` | *Addis Ababa, Ethiopia*
-
-> **Fintech Application Development & Technical Leadership**
-
-**Key Responsibilities:**
-- 🏗️ Lead architecture design for fintech applications using microservices architecture
-- 💳 Develop and implement secure payment processing systems and digital wallet solutions
-- 🔄 Implement CI/CD pipelines automating deployment processes
-- 📊 Optimize application performance and scalability for financial transactions
-- 🔒 Ensure PCI compliance and implement robust security measures
-- 📝 Create technical documentation and architecture diagrams
-- 🔍 Perform system analysis and optimization
-- 🤝 Collaborate with cross-functional teams including product, design, and compliance
-
-
-### **Senior Software Developer** | [Droga Consulting Services](https://www.drogaconsulting.com)
-`April 2025 – December 2025` | *Addis Ababa, Ethiopia*
-
-> **Enterprise Application Development & Technical Leadership**
-
-**Key Responsibilities:**
-- 🏗️ Lead architecture design for enterprise applications using microservices
-- 👨‍🏫 Mentor junior developers and establish engineering best practices
-- 🔄 Implement CI/CD pipelines automating deployment processes
-- 📊 Optimize application performance and scalability
-- 🎯 Conduct code reviews and technical assistance
-- 📝 Create technical documentation and architecture diagrams
-- 🔍 Perform system analysis and optimization
-- 🤝 Collaborate with cross-functional teams
-
----
-
-### **Front-End & Mobile Developer** | [Perago Information Systems](https://www.peragosystems.com)
-`July 2023 – April 2025` | *Addis Ababa, Ethiopia*
-
-> **Cross-Platform Development & UI Engineering**
-
-**Key Responsibilities:**
-- 📱 Developed cross-platform mobile applications
-- 🎨 Built responsive web dashboards and user interfaces
-- 🔗 Integrated REST APIs and third-party services
-- 📦 Optimized application performance and bundle size
-- 🧪 Implemented unit and integration tests
-- 📱 Managed app store deployments
-- 🔄 Implemented real-time features using WebSocket
-- 🎯 Collaborated with product designers and stakeholders
-
----
-
-### **Front-End Developer** | [Risidio](https://www.risidio.com)
-`June 2024 – February 2026` | *London, UK (Remote)*
-
-> **Web3 & Frontend Development**
-
-**Key Responsibilities:**
-- ⛓️ Developed Web3 applications and NFT marketplaces
-- 🎭 Implemented responsive designs with modern CSS frameworks
-- 🔒 Worked on blockchain integration projects
-- 🤝 Collaborated with an international remote team
-- 🔐 Implemented secure wallet connections
-- 📊 Built analytics dashboards for NFT metrics
-- 🚀 Optimized frontend performance for Web3 apps
----
-
-### **Freelance Full Stack Developer** | Self-Employed
-`January 2022 – Present` | *Remote*
-
-> **End-to-End Development & Client Solutions**
-
-**Key Responsibilities:**
-- 🚀 Delivered end-to-end web and mobile applications
-- 🤝 Worked directly with clients to understand requirements
-- 🎯 Managed project timelines and deliverables
-- 📚 Stayed updated with latest technologies
-- 💰 Handled client communication and project scoping
-- 🔧 Provided maintenance and support
-
----
-
-## 📊 **GitHub Analytics**
-
-<div align="center">
-
-### **📈 Development Statistics**
+<!-- ============================== EXPERIENCE ============================== -->
+## 💼 Experience
 
 <table>
 <tr>
+<td width="22%"><b>Feb 2026 – Dec 2026</b></td>
 <td>
+<b>Senior Software Developer</b> · <a href="https://www.onetap.et">OneTap Technologies</a><br/>
+<sub>Addis Ababa · Fintech</sub><br/>
+Led architecture of fintech apps on microservices · secure payment processing and digital wallets · CI/CD automation · PCI-compliant security · performance tuning for financial transactions · technical docs and architecture diagrams.
+</td>
+</tr>
+<tr>
+<td><b>Apr 2025 – Dec 2025</b></td>
+<td>
+<b>Senior Software Developer</b> · <a href="https://www.drogaconsulting.com">Droga Consulting Services</a><br/>
+<sub>Addis Ababa · Enterprise</sub><br/>
+Led microservices architecture for enterprise apps · mentored junior developers and set engineering standards · CI/CD pipelines · code reviews · performance and scalability optimization.
+</td>
+</tr>
+<tr>
+<td><b>Jun 2024 – Feb 2026</b></td>
+<td>
+<b>Front-End Developer</b> · <a href="https://www.risidio.com">Risidio</a><br/>
+<sub>London, UK · Remote · Web3</sub><br/>
+Built Web3 apps and NFT marketplaces · secure wallet connections · blockchain integrations · analytics dashboards for NFT metrics · frontend performance work with an international remote team.
+</td>
+</tr>
+<tr>
+<td><b>Jul 2023 – Apr 2025</b></td>
+<td>
+<b>Front-End & Mobile Developer</b> · <a href="https://www.peragosystems.com">Perago Information Systems</a><br/>
+<sub>Addis Ababa · Cross-platform</sub><br/>
+Built cross-platform mobile apps and responsive web dashboards · REST and third-party integrations · real-time features with WebSocket · unit and integration tests · app store deployments.
+</td>
+</tr>
+<tr>
+<td><b>Jan 2022 – Present</b></td>
+<td>
+<b>Freelance Full Stack Developer</b> · Self-employed<br/>
+<sub>Remote</sub><br/>
+Delivered end-to-end web and mobile apps for clients · requirements, scoping, timelines and ongoing support.
+</td>
+</tr>
+</table>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=birkuwoldie&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&include_all_commits=true&count_private=true&hide=issues)
+<br/>
+
+<!-- ============================== PROJECTS ============================== -->
+## 🏆 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏭 ERP Manufacturing System
+Enterprise resource planning for manufacturers: inventory, production planning, multi-location support and financial reporting with real-time analytics.
+
+`Next.js 14` `TypeScript` `Tailwind` `Redux Toolkit` `Django` `DRF` `Celery` `Redis` `PostgreSQL` `Docker` `AWS`
 
 </td>
-<td>
+<td width="50%" valign="top">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=birkuwoldie&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&langs_count=10&exclude_repo=github-readme-stats)
+### 🎓 Smart School Management System
+Unified platform for admissions, attendance, grading, parent communication and school finances, with a mobile app for parents and teachers.
+
+`React Native` `Expo` `Django` `DRF` `Socket.io` `Celery` `PostgreSQL` `Firebase` `Supabase` `JWT`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 E-commerce Marketplace
+Scalable multi-vendor marketplace with real-time notifications, a recommendation engine, analytics and payment processing.
+
+`React` `Next.js` `Material UI` `Tailwind` `Framer Motion` `Django REST` `Celery` `Redis` `Elasticsearch` `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI-Powered Chat (RAG)
+Document Q&A and context-aware conversation using Retrieval-Augmented Generation: document processing, semantic search, conversation memory and streaming responses.
+
+`React` `TypeScript` `FastAPI` `LangChain` `OpenAI` `Pinecone` `MongoDB` `Redis` `WebSocket`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🚗 Ride-Hailing Mobile App
+Complete on-demand transport platform: real-time tracking, payments, trip history and driver verification.
+
+`React Native` `Expo` `Mapbox` `WebRTC` `Node.js` `Express` `Socket.io` `MongoDB` `Redis`
 
 </td>
 </tr>
 </table>
 
-### **📊 Contribution Activity**
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=birkuwoldie&theme=react-dark&bg_color=0d1117&hide_border=true&area=true&area_color=58a6ff&height=300&custom_title=Contribution%20Activity)
-
-### **🏅 GitHub Trophies**
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=birkuwoldie&theme=onedark&no-frame=true&row=2&column=4)
-
+<div align="center">
+<a href="https://github.com/birkuwoldie?tab=repositories"><img src="https://img.shields.io/badge/Browse_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </div>
 
----
+<br/>
 
-## 🏆 **Featured Projects**
+<!-- ============================== HOW I BUILD ============================== -->
+## 🧭 How I Build
 
-### **ERP Manufacturing System** 🏭
-*Enterprise Resource Planning for the manufacturing sector*
+```mermaid
+flowchart LR
+    A[🔎 Understand<br/>the problem] --> B[📐 Design<br/>architecture]
+    B --> C[💻 Build<br/>in sprints]
+    C --> D[🧪 Test<br/>unit · integration · E2E]
+    D --> E[🚀 Ship<br/>CI/CD]
+    E --> F[📊 Monitor<br/>& improve]
+    F -.feedback.-> A
+```
 
-**Overview:** A comprehensive ERP solution designed specifically for manufacturing companies to streamline operations, manage inventory, and optimize production processes.
+| Principle | What it means in practice |
+|---|---|
+| 🧪 **Test-driven** | Tests first where it counts, coverage on critical paths |
+| 🔄 **Automate everything** | CI/CD pipelines for build, test and deploy |
+| 🔐 **Security by design** | Auth, secrets and compliance considered from day one |
+| 📱 **Mobile-first** | Responsive and accessible by default |
+| ⚡ **Performance-focused** | Measure first, then optimize |
+| 🤝 **Collaborative** | Code reviews, pair programming, mentoring |
 
-**Tech Stack:**
-- **Frontend:** Next.js 14, TypeScript, Tailwind CSS, Redux Toolkit
-- **Backend:** Django, Django REST Framework, Celery, Redis
-- **Database:** PostgreSQL, Redis Cache
-- **DevOps:** Docker, GitHub Actions, AWS (EC2, S3, RDS)
-- **Features:** Real-time analytics, Inventory management, Multi-location support, Production planning, Financial reporting
+<br/>
 
-
----
-
-### **Smart School Management System** 🎓
-*Unified platform for academic, administrative, and financial operations*
-
-**Overview:** A comprehensive platform that digitizes school operations including admissions, attendance, grading, parent communication, and financial management.
-
-**Tech Stack:**
-- **Mobile:** React Native, Expo, WebRTC, Push Notifications
-- **Backend:** Python, Django, Django REST framework, Socket.io, Celery, Redis
-- **Database:** PostgreSQL, Firebase, Supabase
-- **Features:** Video calls, EHR management, Appointment scheduling
-- **Security:** HIPAA compliant, End-to-end encryption, JWT authentication
-
-
----
-
-### **E-commerce Marketplace** 🛒
-*Scalable multi-vendor marketplace*
-
-**Overview:** A feature-rich e-commerce platform enabling multiple vendors to sell products while providing a seamless shopping experience for customers.
-
-**Tech Stack:**
-- **Frontend:** React, Next.js, Material UI, TailwindCSS, Framer Motion
-- **Backend:** Django REST Framework, Celery, Redis, WebSockets
-- **Database:** PostgreSQL, Elasticsearch, Redis Cache, SQLite (dev)
-- **Features:** Real-time notifications, Recommendation engine, Analytics, Payment processing
-
-
----
-
-### **AI-Powered Chat Application** 🤖
-*RAG-based conversational AI with document retrieval*
-
-**Overview:** An intelligent chat application leveraging Retrieval-Augmented Generation (RAG) for document-based Q&A and context-aware conversations.
-
-**Tech Stack:**
-- **Frontend:** React, TypeScript, Tailwind CSS, WebSocket
-- **Backend:** Python, FastAPI, LangChain, Pinecone Vector DB, OpenAI API
-- **Database:** MongoDB, Redis, Pinecone
-- **Features:** Document processing, Semantic search, Conversation memory, Streaming responses
----
-
-### **Ride-Hailing Mobile App** 🚗
-*On-demand transportation platform*
-
-**Overview:** A complete ride-hailing solution connecting passengers with drivers, featuring real-time tracking, payments, and ride management.
-
-**Tech Stack:**
-- **Mobile:** React Native, Expo, Mapbox, WebRTC
-- **Backend:** Node.js, Express, Socket.io, MongoDB, Redis
-- **Features:** Real-time tracking, Payment processing, Trip history, Driver verification
----
-
-## 🛠️ **Technical Toolkit**
-
-<div align="">
-
-### **Frontend Development**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-
-### **Backend Development**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-
-### **Mobile Development**
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-
-### **DevOps & Cloud**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-
-### **AI & Machine Learning**
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-### **Tools & Technologies**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-
-</div>
-
----
-
-## 🎓 **Education & Learning Journey**
-
-### **🏛️ Academic Background**
-
-| **Institution** | **Degree/Program** | **Duration** | **Location** | 
-
-|-----------------|-------------------|--------------|--------------|------------------|
-
-| **National Institute of Technology (NIT) Andhra Pradesh** | Bachelor of Technology in Electronics and Communication Engineering | 2019 – 2023 | Andhra Pradesh, India |
-
-| **Addis Ababa Science and Technology University (AASTU)** | Electromechanical Engineering (Transfer) | 2017 – 2019 | Addis Ababa, Ethiopia |
-
-### **🎖️ Academic Honors & Achievements**
-- **SII Scholarship Awardee** – Awarded prestigious scholarship for academic excellence in engineering (Full tuition + living expenses)
-- **Technical Projects** – Led multiple capstone projects with industry applications
-
-### **📚 Professional Certifications**
+<!-- ============================== STATS ============================== -->
+## 📊 GitHub Analytics
 
 <div align="center">
 
-| Certification | Issuer | Status |
-|---------------|--------|--------|
-| [Meta Backend Developer Certificate](https://www.coursera.org/professional-certificates/meta-back-end-developer) | Meta | ✅ Certified |
-| [React Native Specialization](https://www.coursera.org/specializations/react-native) | Coursera | ✅ Certified |
-| [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) | Amazon Web Services | ✅ Certified |
-| [Advanced React](https://www.coursera.org/learn/advanced-react) | Coursera | ✅ Certified |
-| [Python for Data Science](https://www.coursera.org/professional-certificates/ibm-data-science) | IBM | ✅ Certified |
-| [Django Certification](https://www.djangoproject.com/) | Django Software Foundation | ✅ Certified |
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=birkuwoldie&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&hide=issues" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=birkuwoldie&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<img src="https://streak-stats.demolab.com?user=birkuwoldie&theme=tokyonight&hide_border=true&background=00000000" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=birkuwoldie&theme=tokyo-night&hide_border=true&area=true&bg_color=00000000&custom_title=Contribution%20Activity" width="100%"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=birkuwoldie&theme=onedark&no-frame=true&no-bg=true&row=1&column=7" />
 
 </div>
 
----
+<br/>
 
-## 📈 **Development Philosophy**
+<!-- ============================== EDUCATION ============================== -->
+## 🎓 Education & Certifications
 
-I build software with a long-term mindset — focusing not only on solving today's problems, but on creating systems that scale and remain maintainable. My approach combines technical excellence with business understanding to deliver solutions that truly make a difference.
+| Institution | Program | Years | Location |
+|---|---|---|---|
+| **National Institute of Technology (NIT) Andhra Pradesh** | B.Tech, Electronics & Communication Engineering | 2019 – 2023 | Andhra Pradesh, India |
+| **Addis Ababa Science and Technology University (AASTU)** | Electromechanical Engineering (transfer) | 2017 – 2019 | Addis Ababa, Ethiopia |
 
-### **Engineering Principles**
-- ✅ **Test-Driven Development** – Write tests first, code second
-- ✅ **CI/CD pipelines** – Automate everything that can be automated
-- ✅ **Mobile-first & responsive design** – Build for the smallest screen first
-- ✅ **Security by design** – Integrate security from day one
-- ✅ **Performance-focused development** – Optimize for speed and efficiency
-- ✅ **Collaborative workflows** – Embrace pair programming and code reviews
-- ✅ **Clean Code** – Write code that tells a story
-- ✅ **Documentation** – Document as you code
-- ✅ **Continuous Learning** – Stay curious and keep learning
+🎖️ **SII Scholarship Awardee**, full tuition and living expenses for academic excellence in engineering.
 
-### **My Development Approach**
+<div align="center">
 
-**1. Understanding the Problem:**
-- Deep dive into requirements
-- User research and feedback
-- Business value assessment
+[![Meta Backend Developer](https://img.shields.io/badge/Meta-Backend_Developer-0866FF?style=for-the-badge&logo=meta&logoColor=white)](https://www.coursera.org/professional-certificates/meta-back-end-developer)
+[![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/certification/certified-cloud-practitioner/)
+[![React Native](https://img.shields.io/badge/Coursera-React_Native-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://www.coursera.org/specializations/react-native)
+[![Advanced React](https://img.shields.io/badge/Coursera-Advanced_React-0056D2?style=for-the-badge&logo=react&logoColor=white)](https://www.coursera.org/learn/advanced-react)
+[![IBM Data Science](https://img.shields.io/badge/IBM-Python_for_Data_Science-052FAD?style=for-the-badge&logo=ibm&logoColor=white)](https://www.coursera.org/professional-certificates/ibm-data-science)
 
-**2. Solution Design:**
-- Architecture planning
-- Technology selection
-- Scalability considerations
+</div>
 
-**3. Development:**
-- Agile methodology
-- Sprint planning
-- Regular feedback loops
+<br/>
 
-**4. Testing & Quality:**
-- Unit testing
-- Integration testing
-- E2E testing
-- Performance testing
+<!-- ============================== ACHIEVEMENTS ============================== -->
+## 🌟 Impact
 
-**5. Deployment & Monitoring:**
-- CI/CD implementation
-- Performance monitoring
-- Error tracking
+<div align="center">
 
----
+| ⚡ 30% | 🚀 40% | 🐛 50% | 📦 15+ |
+|:---:|:---:|:---:|:---:|
+| faster app load times | faster deployments via CI/CD | fewer bugs via better testing | projects delivered |
 
-## 🌟 **Key Achievements & Milestones**
+</div>
 
-### Professional Achievements
-- 🏆 **30% Performance Improvement** – Optimized application loading times
-- 🏆 **40% Faster Deployments** – Implemented CI/CD pipelines
-- 🏆 **50% Reduction in Bugs** – Enhanced testing strategies
-- 🏆 **15+ Successful Projects** – Delivered across various domains
+**Community:** 👨‍🏫 Tech mentor · 📝 Technical writer on [dev.to](https://dev.to/birkuwoldie) · 🎤 Speaker at local and international events · 👥 Founder of a local developer meetup
 
-### Community Involvement
-- 👨‍🏫 **Tech Mentor** – Mentoring aspiring developers online
-- 📝 **Technical Writer** – Regular blog posts on dev.to
-- 🎤 **Speaker** – Presented at local and international events
-- 👥 **Community Builder** – Founded local developer meetup
+<br/>
 
----
+<!-- ============================== COLLAB ============================== -->
+## 🤝 Let's Collaborate
 
-## 🤝 **Let's Collaborate**
+I'm open to:
 
-**I'm currently interested in:**
-- 🚀 Senior Full-Stack Engineering roles
-- 🏗️ Architecture & scalability consulting
+- 🚀 **Senior Full-Stack Engineering** roles
+- 🏗️ Architecture and scalability consulting
 - 🌐 Open-source contributions
-- 👨‍🏫 Mentorship programs
-- 🎤 Speaking engagements
-- 📝 Technical writing opportunities
-- 💡 Startup advisory roles
-- 🔬 Research collaborations
+- 👨‍🏫 Mentorship, 🎤 speaking and 📝 technical writing
+- 💡 Startup advisory and 🔬 research collaborations
 
-**Why work with me?**
-- 💪 **Proven Track Record** – 3+ years experience, 15+ projects
-- 🎯 **Problem Solver** – Solutions focused approach
-- 👨‍💻 **Technical Excellence** – Latest tech stacks and best practices
-- 📈 **Business Understanding** – Align tech with business goals
-- 🤝 **Team Player** – Strong collaborative skills
-- 🚀 **Fast Learner** – Quick to adapt to new technologies
+**Why work with me?** Proven delivery across fintech, ERP, e-commerce and AI products; a solutions-first mindset; strong business understanding; and I pick up new technology fast.
 
----
-
-## 📞 **Get in Touch**
+<br/>
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:birkuwoldie98@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/birkutelele/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/251960663713)
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://birku.dev)
-[![Calendar](https://img.shields.io/badge/📅_Schedule_Call-4285F4?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://cal.com/birku)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/birkuwoldie)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@birkuwoldie)
-[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/birkuwoldie)
+<a href="mailto:birkuwoldie98@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-birkuwoldie98%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-</div>
+<br/><br/>
 
----
+<img src="https://komarev.com/ghpvc/?username=birkuwoldie&color=58a6ff&style=flat-square&label=PROFILE+VIEWS" />
 
-<div align="center">
+*"Transforming ideas into scalable digital solutions"* ✨
 
-![Profile Views](https://komarev.com/ghpvc/?username=birkuwoldie&color=58a6ff&style=flat-square&label=PROFILE+VIEWS)
-![Last Updated](https://img.shields.io/badge/🔄_Last_Updated-March_2026-2EA043?style=flat-square)
-
-**"Transforming ideas into scalable digital solutions"** ✨
-
----
-
-### **📌 Quick Links**
-[![GitHub Repos](https://img.shields.io/badge/📁_View_Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/birkuwoldie?tab=repositories)
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://birku.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/birkutelele/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:birkuwoldie98@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%"/>
 
 </div>
