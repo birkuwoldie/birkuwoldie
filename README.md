@@ -220,9 +220,16 @@ flowchart LR
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="./github-metrics.svg" alt="GitHub metrics" width="100%"/>
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=birkuwoldie&theme=tokyonight&hide_border=true&background=00000000" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=birkuwoldie&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&hide=issues" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=birkuwoldie&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<img src="https://streak-stats.demolab.com?user=birkuwoldie&theme=tokyonight&hide_border=true&background=00000000" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=birkuwoldie&theme=tokyo-night&hide_border=true&area=true&bg_color=00000000&custom_title=Contribution%20Activity" width="100%"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=birkuwoldie&theme=onedark&no-frame=true&no-bg=true&row=1&column=7" />
+
 </div>
 
 <br/>
