@@ -230,7 +230,6 @@ flowchart LR
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=birkuwoldie&theme=tokyo-night&hide_border=true&area=true&bg_color=00000000&custom_title=Contribution%20Activity" width="100%"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=birkuwoldie&theme=onedark&no-frame=true&no-bg=true&row=1&column=7" />
 
 </div>
 
